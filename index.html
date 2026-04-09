@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070b1b" />
+    <title>Nova Consulting — IT‑консалтинг по управлению проектами</title>
+    <meta
+      name="description"
+      content="Премиальный IT‑консалтинг по управлению проектами: поставка, Agile‑трансформация и цифровая трансформация с измеримыми результатами."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true">
+      <div class="blob blob--a"></div>
+      <div class="blob blob--b"></div>
+      <div class="grid"></div>
+    </div>
+    <div class="progress" aria-hidden="true">
+      <div class="progress__bar" id="progressBar"></div>
+    </div>
+
+    <main class="shell">
+      <header class="top" data-reveal>
+        <a class="brand" href="#" aria-label="Nova Consulting — главная">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__text">Nova Consulting</span>
+        </a>
+        <nav class="nav" aria-label="Навигация">
+          <a class="nav__link" href="#services">Услуги</a>
+          <a class="nav__link" href="#why">Почему мы</a>
+          <a class="nav__link" href="#cases">Кейсы</a>
+          <a class="nav__link nav__link--cta" href="#consultation">Получить консультацию</a>
+        </nav>
+      </header>
+
+      <section class="hero" aria-label="Первый экран" id="top">
+        <div class="hero__content" data-reveal>
+          <div class="pill" role="note">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Поставка IT‑проектов. Управленческая ясность. Измеримые результаты.</span>
+          </div>
+
+          <h1 class="title">
+            Премиальный IT‑консалтинг по управлению проектами<br />
+            для сложных программ изменений.
+          </h1>
+
+          <p class="subtitle">
+            Помогаем крупным компаниям выводить критически важные инициативы в срок — за счёт
+            строгого проектного управления, дисциплины исполнения и лидерства трансформаций.
+          </p>
+
+          <div class="cta" id="consultation">
+            <button class="btn" id="ctaButton" type="button">
+              <span>Получить консультацию</span>
+              <span class="btn__icon" aria-hidden="true">→</span>
+            </button>
+            <a class="btn btn--ghost" href="#cases">
+              <span>Посмотреть кейсы</span>
+              <span class="btn__icon" aria-hidden="true">↗</span>
+            </a>
+            <p class="micro" id="ctaHint">
+              30‑минутная установочная встреча. Чёткие следующие шаги. Без обязательств.
+            </p>
+          </div>
+
+          <div class="stats" aria-label="Ключевые показатели" data-reveal>
+            <div class="stat">
+              <div class="stat__num">30%</div>
+              <div class="stat__label">быстрее поставка (в среднем)</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">12–16 недель</div>
+              <div class="stat__label">на стабилизацию программы</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">PMO</div>
+              <div class="stat__label">усиление операционной модели</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card card--metrics" aria-label="Сводка для руководства" data-reveal>
+          <div class="card__top">
+            <div class="lights" aria-hidden="true">
+              <span class="light light--r"></span>
+              <span class="light light--y"></span>
+              <span class="light light--g"></span>
+            </div>
+            <div class="card__title">Сводка</div>
+          </div>
+          <div class="card__body">
+            <div class="snapshot">
+              <div class="snapshot__row">
+                <div class="k">Статус поставки</div>
+                <div class="v"><span class="tag tag--ok">В графике</span></div>
+              </div>
+              <div class="snapshot__row">
+                <div class="k">Критический путь</div>
+                <div class="v">Риски под контролем</div>
+              </div>
+              <div class="snapshot__row">
+                <div class="k">Управление</div>
+                <div class="v">Еженедельный комитет</div>
+              </div>
+              <div class="snapshot__row">
+                <div class="k">Agile‑ритм</div>
+                <div class="v">Стабильные спринты</div>
+              </div>
+              <div class="hr" aria-hidden="true"></div>
+              <div class="snapshot__grid" aria-label="Метрики">
+                <div class="metric">
+                  <div class="metric__num">-22%</div>
+                  <div class="metric__label">время цикла</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__num">+18%</div>
+                  <div class="metric__label">предсказуемость</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__num">2–3x</div>
+                  <div class="metric__label">ясность для стейкхолдеров</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" id="stats" aria-label="Статистика">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Результаты</p>
+          <h2 class="h2">Подтверждённая поставка сложных программ</h2>
+          <p class="p">
+            Опыт руководства, прагматичное управление и воспроизводимое исполнение — подтверждённые метриками.
+          </p>
+        </div>
+        <div class="statsRow" aria-label="Ключевые показатели">
+          <article class="statCard" data-reveal>
+            <div class="statCard__num">50+</div>
+            <div class="statCard__label">проектов поставлено</div>
+          </article>
+          <article class="statCard" data-reveal>
+            <div class="statCard__num">10+</div>
+            <div class="statCard__label">лет опыта</div>
+          </article>
+          <article class="statCard" data-reveal>
+            <div class="statCard__num">95%</div>
+            <div class="statCard__label">удовлетворённость клиентов</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-label="Услуги">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Услуги</p>
+          <h2 class="h2">Консалтинг, ориентированный на поставку</h2>
+          <p class="p">
+            Мы сочетаем управленческую строгость с практическим, «полевым» исполнением.
+          </p>
+        </div>
+        <div class="grid3">
+          <article class="tile" data-reveal>
+            <h3 class="h3">Управление проектами</h3>
+            <p class="p">
+              Восстановление программ, настройка PMO, материалы для комитетов, RAID и
+              устойчивый ритм поставки.
+            </p>
+            <ul class="list">
+              <li>Согласование портфеля и дорожной карты</li>
+              <li>Контроль объёма, бюджета и сроков</li>
+              <li>Координация подрядчиков</li>
+            </ul>
+          </article>
+          <article class="tile" data-reveal>
+            <h3 class="h3">Agile‑трансформация</h3>
+            <p class="p">
+              От ритуалов — к результату: операционная модель, роли, метрики и коучинг
+              для устойчивой Agile‑поставки.
+            </p>
+            <ul class="list">
+              <li>Модель team‑of‑teams</li>
+              <li>OKR и управление ценностью</li>
+              <li>Предсказуемость и пропускная способность</li>
+            </ul>
+          </article>
+          <article class="tile" data-reveal>
+            <h3 class="h3">Цифровая трансформация</h3>
+            <p class="p">
+              Руководство поставкой модернизационных программ — платформы, данные и продуктовые
+              инициативы в условиях реальных ограничений.
+            </p>
+            <ul class="list">
+              <li>Операционный ритм изменений</li>
+              <li>Управление рисками и зависимостями</li>
+              <li>Масштабируемое управление исполнением</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="why" aria-label="Почему мы">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Почему мы</p>
+          <h2 class="h2">Ясность на уровне руководства. Исполнение на уровне команд.</h2>
+          <p class="p">
+            Делаем сложные программы прозрачными и управляемыми — без лишней бюрократии.
+          </p>
+        </div>
+        <div class="grid4">
+          <article class="benefit" data-reveal>
+            <h3 class="h3">Управление, готовое для руководства</h3>
+            <p class="p">Пакеты для комитетов, журнал решений и чёткая ответственность.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <h3 class="h3">Лидеры поставки «в поле»</h3>
+            <p class="p">Встраиваемся в команды, снимаем блокеры и удерживаем темп.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <h3 class="h3">Метрики, влияющие на поведение</h3>
+            <p class="p">Время цикла, предсказуемость, burn‑up и тепловые карты рисков.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <h3 class="h3">Lean‑подход: минимум лишнего</h3>
+            <p class="p">Шаблоны и процессы — только там, где они повышают результативность.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="team" aria-label="Команда">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Команда</p>
+          <h2 class="h2">Старшие практики с фокусом на поставке</h2>
+          <p class="p">
+            Компактная команда высокого уровня, сочетающая управленческую коммуникацию и практическое лидерство в программах.
+          </p>
+        </div>
+
+        <div class="teamGrid" aria-label="Профили специалистов">
+          <article class="profile" data-reveal>
+            <div class="profile__top">
+              <div class="avatar" aria-hidden="true">АМ</div>
+              <div class="profile__meta">
+                <div class="profile__name">Алексей Морозов</div>
+                <div class="profile__role">Руководитель проекта • Поставка программ</div>
+              </div>
+            </div>
+            <p class="p">
+              Ведёт сложные программы изменений с фокусом на управлении, выравнивании ожиданий стейкхолдеров и ритме поставки.
+            </p>
+            <div class="chips" aria-label="Ключевые компетенции">
+              <span class="chip2">PMO</span>
+              <span class="chip2">Комитеты</span>
+              <span class="chip2">Подрядчики</span>
+            </div>
+          </article>
+
+          <article class="profile" data-reveal>
+            <div class="profile__top">
+              <div class="avatar" aria-hidden="true">ИС</div>
+              <div class="profile__meta">
+                <div class="profile__name">Ирина Смирнова</div>
+                <div class="profile__role">Руководитель Agile‑трансформации</div>
+              </div>
+            </div>
+            <p class="p">
+              Выстраивает операционные модели, которые работают в реальных ограничениях: метрики, коучинг и lean‑практики, приводящие к результату.
+            </p>
+            <div class="chips" aria-label="Ключевые компетенции">
+              <span class="chip2">OKR</span>
+              <span class="chip2">Flow‑метрики</span>
+              <span class="chip2">Коучинг</span>
+            </div>
+          </article>
+
+          <article class="profile" data-reveal>
+            <div class="profile__top">
+              <div class="avatar" aria-hidden="true">ДК</div>
+              <div class="profile__meta">
+                <div class="profile__name">Даниил Ким</div>
+                <div class="profile__role">Руководитель трансформации • Digital‑программы</div>
+              </div>
+            </div>
+            <p class="p">
+              Ведёт модернизационные инициативы: управление зависимостями, контроль рисков и прозрачные контрольные точки поставки.
+            </p>
+            <div class="chips" aria-label="Ключевые компетенции">
+              <span class="chip2">Дорожная карта</span>
+              <span class="chip2">Риски</span>
+              <span class="chip2">Зависимости</span>
+            </div>
+          </article>
+
+          <article class="profile" data-reveal>
+            <div class="profile__top">
+              <div class="avatar" aria-hidden="true">СП</div>
+              <div class="profile__meta">
+                <div class="profile__name">София Петрова</div>
+                <div class="profile__role">Аналитика и эффективность</div>
+              </div>
+            </div>
+            <p class="p">
+              Превращает данные о поставке в управленческие решения: предсказуемость, время цикла, портфельные срезы и дашборды для руководства.
+            </p>
+            <div class="chips" aria-label="Ключевые компетенции">
+              <span class="chip2">Дашборды</span>
+              <span class="chip2">Предсказуемость</span>
+              <span class="chip2">Портфель</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="cases" aria-label="Кейсы">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Кейсы</p>
+          <h2 class="h2">Результаты, которые можно измерить</h2>
+          <p class="p">
+            Примеры типичных эффектов. Подход адаптируем под ваш контекст.
+          </p>
+        </div>
+
+        <div class="cases">
+          <article class="case" data-reveal>
+            <div class="case__top">
+              <div class="case__title">Корпоративная платформенная программа</div>
+              <div class="tag">PMO и восстановление поставки</div>
+            </div>
+            <p class="p">
+              Стабилизировали управление, прояснили критический путь, выровняли работу подрядчиков и
+              восстановили предсказуемую поставку инкрементов.
+            </p>
+            <div class="case__metrics">
+              <div class="m">
+                <div class="m__num">30%</div>
+                <div class="m__label">быстрее поставка</div>
+              </div>
+              <div class="m">
+                <div class="m__num">-40%</div>
+                <div class="m__label">меньше блокеров</div>
+              </div>
+              <div class="m">
+                <div class="m__num">8 недель</div>
+                <div class="m__label">до устойчивого ритма</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case" data-reveal>
+            <div class="case__top">
+              <div class="case__title">Agile‑масштабирование</div>
+              <div class="tag">Операционная модель</div>
+            </div>
+            <p class="p">
+              Внедрили единый контур планирования, flow‑метрики и управление межкомандными зависимостями,
+              не снижая скорости команд.
+            </p>
+            <div class="case__metrics">
+              <div class="m">
+                <div class="m__num">+18%</div>
+                <div class="m__label">предсказуемость</div>
+              </div>
+              <div class="m">
+                <div class="m__num">-22%</div>
+                <div class="m__label">время цикла</div>
+              </div>
+              <div class="m">
+                <div class="m__num">12 недель</div>
+                <div class="m__label">до внедрения</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="final" aria-label="Финальный призыв к действию">
+        <div class="final__inner" data-reveal>
+          <h2 class="h2 h2--big">Готовы повысить результативность поставки?</h2>
+          <p class="p">
+            Запланируйте короткую консультацию, чтобы оценить «здоровье» программы и определить
+            самые результативные точки воздействия.
+          </p>
+          <div class="cta">
+            <button class="btn" id="finalCta" type="button">
+              <span>Получить консультацию</span>
+              <span class="btn__icon" aria-hidden="true">→</span>
+            </button>
+            <p class="micro">Ответим в течение 1 рабочего дня.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="booking" aria-label="Запись">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">Запись</p>
+          <h2 class="h2">Запросить консультацию</h2>
+          <p class="p">
+            Опишите задачу — мы предложим структурированный следующий шаг и план работы.
+          </p>
+        </div>
+
+        <div class="booking" data-reveal>
+          <form class="form" id="bookingForm" novalidate>
+            <div class="form__grid">
+              <label class="field">
+                <span class="field__label">ФИО</span>
+                <input class="input" name="name" autocomplete="name" required placeholder="Иван Иванов" />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Рабочая почта</span>
+                <input
+                  class="input"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="name@company.ru"
+                />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Компания</span>
+                <input class="input" name="company" autocomplete="organization" placeholder="Название компании" />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Направление</span>
+                <select class="input" name="service" required>
+                  <option value="" selected>Выберите направление</option>
+                  <option value="project-management">Управление проектами</option>
+                  <option value="agile">Agile‑трансформация</option>
+                  <option value="digital">Цифровая трансформация</option>
+                </select>
+              </label>
+
+              <label class="field field--full">
+                <span class="field__label">Цель и контекст</span>
+                <textarea
+                  class="input input--area"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Контекст, цели, сроки и известные ограничения…"
+                ></textarea>
+              </label>
+            </div>
+
+            <div class="form__actions">
+              <button class="btn" id="bookingSubmit" type="submit">
+                <span class="btn__text">Отправить запрос</span>
+                <span class="btn__icon" aria-hidden="true">→</span>
+              </button>
+              <p class="micro">
+                Отправляя форму, вы соглашаетесь на связь с вами по данному запросу. Маркетинговых рассылок не будет.
+              </p>
+            </div>
+          </form>
+
+          <aside class="booking__aside" aria-label="Какой будет следующий шаг">
+            <div class="asideCard">
+              <div class="asideCard__title">Что дальше</div>
+              <ul class="asideList">
+                <li>Оценим вводные (в течение дня)</li>
+                <li>30‑минутная установочная встреча</li>
+                <li>Короткий письменный план с вариантами</li>
+              </ul>
+              <div class="asideMeta">
+                <span class="tag">Обычно отвечаем</span>
+                <span class="tag tag--ok">в течение 1 рабочего дня</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <footer class="footer" id="contact" data-reveal>
+        <div class="footer__left">
+          © <span id="year"></span> Nova Consulting
+          <span class="footer__muted">• IT‑консалтинг по управлению проектами</span>
+        </div>
+        <div class="footer__right">
+          <a class="footer__link" href="#services">Услуги</a>
+          <a class="footer__link" href="#cases">Кейсы</a>
+          <a class="footer__link" href="#consultation">Контакты</a>
+        </div>
+      </footer>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast__dot" aria-hidden="true"></div>
+      <div class="toast__text" id="toastText">Готово.</div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
